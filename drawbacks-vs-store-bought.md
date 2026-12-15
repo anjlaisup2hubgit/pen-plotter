@@ -13,91 +13,17 @@ Prices and specs below are rough. Store prices change often, so check them befor
 
 ## Drawbacks
 
-### 1. The pen arm sticks out (biggest weakness)
-
-The pen sits on the end of two rods that reach out over the paper, held only at the center block. This is called a cantilever: a beam held at one end only.
-
-- The further the pen reaches, the more the arm bends and shakes.
-- Lines at the far edge of the page can look wavy or slightly doubled.
-- Fast direction changes (sharp corners in letters) make the arm wiggle.
-
-Store-bought plotters use the same idea, but with stiff metal rails, tight factory fits and tuned speeds, so the shake is much smaller.
-
-**What it means for you:** write slower near the far edge, and keep the pen holder as light as you can.
-
-### 2. Hand-made frame parts
-
-The end blocks and center block are cut and drilled by hand (or printed).
-
-- Holes that are not exactly 60 mm apart, or not straight, make the bearings rub or stick.
-- If the top rods are not at exactly 90 degrees to the bottom rods, every square comes out slanted.
-- Wood can swell or shrink with damp weather and slowly go out of line.
-
-A factory machine is square and straight out of the box. Yours will need checking and adjusting.
-
-### 3. Thin 8 mm rods
-
-8 mm steel rods bend a little under their own weight and the weight of the motor and pen holder. Over 340 to 420 mm this is enough to notice. Store-bought plotters often use aluminium rails, which are stiffer for their weight.
-
-### 4. The Y motor carries the X motor
-
-The X motor sits on the center block, so the Y motor has to push the X motor, the top rods and the pen holder around. More weight means:
-
-- slower speed-up and slow-down,
-- more shake when stopping,
-- more chance of the motor skipping a step.
-
-### 5. No "home" switches
-
-The machine has no switches to find its starting corner, so:
-
-- you push the pen to the corner by hand and type `G92 X0 Y0` every time you turn it on,
-- the start point moves a little every time, so text will not line up exactly between pages,
-- if a motor skips a step mid-page, the machine does not know, and everything after that is shifted.
-
-Many store-bought plotters also skip home switches, but they are tuned so skipping almost never happens.
-
-### 6. Cheap, noisy pen lift
-
-The SG90 servo is the cheapest servo there is.
-
-- It can twitch or buzz while holding still.
-- Its plastic gears wear out.
-- The pen may not land in exactly the same way every time.
-
-Store-bought plotters use better pen lifts with a gentler, more even drop.
-
-### 7. Loud and warm motor drivers
-
-A4988 drivers make the motors whine and hum, and they get hot. Newer "silent" drivers (often sold as TMC2208 or TMC2209) are much quieter and fit the same shield. Store-bought plotters are usually quieter.
-
-### 8. Old, hobby control software
-
-GRBL on the Uno works well, but:
-
-- grbl-servo is a small hobby version made by one person, not a big supported project,
-- the Uno has very little memory, so there is no room for new features,
-- the computer must stay plugged in and awake for the whole page.
-
-### 9. You must write the handwriting software yourself
-
-This is the biggest difference in practice. Store-bought plotters come with ready-made software (for example add-ons for the free drawing app Inkscape) that can already draw text in single-line fonts. With this build you still have to:
-
-- record each letter of your handwriting,
-- write a program that turns text into G-code,
-- add small random changes so letters do not look copied.
-
-### 10. Time and skill
-
-- Build time: about 2 or 3 weekends if you are new.
-- Tuning time: often another weekend of fixing belts, rods and settings.
-- Many small things can go wrong (driver in backwards, wrong voltage, power wires swapped), and some of them burn out parts.
-
-### 11. Smaller things
-
-- Loose paper must be taped down, or the pen drags it.
-- Thick notebooks need the whole machine raised.
-- The 12 V wiring is safe if done right, but a wrong connection can kill the shield.
+1. **The pen arm sticks out:** the pen hangs on the end of rods held only at the center block, so it shakes and makes wavy lines, worst at the far edge of the page.
+2. **Hand-made frame parts:** holes drilled by hand are rarely perfectly straight or evenly spaced, so bearings can stick and squares can come out slanted.
+3. **Thin 8 mm rods:** the rods bend a little under the weight of the motor and pen holder, which store-bought aluminium rails mostly avoid.
+4. **The Y motor carries the X motor:** the extra weight makes the machine slower to start and stop, shakier, and more likely to skip steps.
+5. **No "home" switches:** you set the start corner by hand each time, so pages don't line up exactly, and a skipped step shifts everything after it without warning.
+6. **Cheap pen lift:** the SG90 servo can twitch, buzz and wear out its plastic gears, so the pen doesn't always land the same way.
+7. **Loud, warm motor drivers:** A4988 drivers make the motors whine and get hot, while quieter "silent" drivers (TMC2208 or TMC2209) fit the same board.
+8. **Old hobby control software:** grbl-servo is a small one-person project on a low-memory board, and your computer must stay plugged in and awake for the whole page.
+9. **You write the handwriting software yourself:** store-bought plotters come with ready text-drawing software, but here you must record your letters and write the program that turns text into moves.
+10. **Time and skill:** expect 2 to 4 weekends of building and tuning, and some wiring mistakes can burn out parts.
+11. **Paper handling:** loose paper must be taped down, and thick notebooks need the whole machine raised to match.
 
 ## How big is the difference?
 
