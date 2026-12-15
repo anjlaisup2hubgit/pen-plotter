@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <pattern id="wood" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#d9b27c"/>
+      <path d="M0,4 q6,-2 12,0 M0,10 q6,-2 12,0" stroke="#c49a62" stroke-width="1" fill="none"/>
+    </pattern>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9aa3ab"/><stop offset="0.5" stop-color="#e3e7ea"/><stop offset="1" stop-color="#9aa3ab"/>
+    </linearGradient>
+    <linearGradient id="steelH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9aa3ab"/><stop offset="0.5" stop-color="#e3e7ea"/><stop offset="1" stop-color="#9aa3ab"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Table -->
+  <rect width="960" height="660" fill="#f3efe8"/>
+  <text x="30" y="34" font-size="20" font-weight="700" fill="#222">Finished handwriting pen plotter</text>
+
+  <!-- ============ TOP VIEW ============ -->
+  <g transform="translate(20,40)">
+
+  <!-- A4 paper (under the arm) -->
+  <rect x="380" y="190" width="210" height="297" fill="#ffffff" stroke="#cfcfcf" filter="url(#shadow)"/>
+  <!-- tape on corners -->
+  <g fill="#f5e6a8" opacity="0.85">
+    <rect x="372" y="184" width="22" height="9" transform="rotate(-35 383 188)"/>
+    <rect x="576" y="184" width="22" height="9" transform="rotate(35 587 188)"/>
+    <rect x="372" y="482" width="22" height="9" transform="rotate(35 383 486)"/>
+    <rect x="576" y="482" width="22" height="9" transform="rotate(-35 587 486)"/>
+  </g>
+  <!-- handwriting already written -->
+  <g stroke="#1f3a93" stroke-width="1.3" fill="none" stroke-linecap="round">
+    <path d="M400,222 q3,-7 6,0 t6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0 t6,0"/>
+    <path d="M400,248 q3,-7 6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0 t6,0 t6,0"/>
+    <path d="M400,274 q3,-7 6,0 t6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0 t6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0"/>
+    <path d="M400,300 q3,-7 6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0"/>
+    <path d="M400,326 q3,-7 6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0 t6,0 t6,0 m8,0 q3,-7 6,0 t6,0 t6,0 t6,0 t6,0 t6,0 t6,0"/>
+  </g>
+
+  <!-- Back end block with Y motor -->
+  <rect x="80" y="70" width="150" height="40" rx="3" fill="url(#wood)" stroke="#8a6a3d"/>
+  <!-- Front end block -->
+  <rect x="80" y="540" width="150" height="40" rx="3" fill="url(#wood)" stroke="#8a6a3d"/>
+
+  <!-- Y drawer slides (450 mm) -->
+  <rect x="111" y="95" width="17" height="460" fill="url(#steel)" stroke="#6d757c"/>
+  <line x1="119.5" y1="97" x2="119.5" y2="553" stroke="#7d868d" stroke-dasharray="2 4"/>
+  <rect x="182" y="95" width="17" height="460" fill="url(#steel)" stroke="#6d757c"/>
+  <line x1="190.5" y1="97" x2="190.5" y2="553" stroke="#7d868d" stroke-dasharray="2 4"/>
+
+  <!-- Y belt and pulleys -->
+  <line x1="147" y1="92" x2="147" y2="560" stroke="#222" stroke-width="3"/>
+  <line x1="163" y1="92" x2="163" y2="560" stroke="#222" stroke-width="3"/>
+  <circle cx="155" cy="560" r="9" fill="#c9ced2" stroke="#555"/>
+  <circle cx="155" cy="560" r="3" fill="#555"/>
+  <!-- Y motor (pancake NEMA 17) -->
+  <rect x="134" y="44" width="42" height="42" rx="4" fill="#2b2b2b" stroke="#000"/>
+  <circle cx="155" cy="65" r="11" fill="#444"/>
+  <circle cx="155" cy="92" r="9" fill="#c9ced2" stroke="#555"/>
+  <circle cx="155" cy="92" r="3" fill="#555"/>
+
+  <!-- Center carriage -->
+  <rect x="70" y="285" width="170" height="100" rx="4" fill="url(#wood)" stroke="#8a6a3d" filter="url(#shadow)"/>
+  <!-- belt clamp to carriage -->
+  <rect x="140" y="375" width="30" height="12" rx="2" fill="#444"/>
+
+  <!-- X drawer slides (342 mm), reaching right over the paper -->
+  <rect x="40" y="292" width="355" height="17" fill="url(#steelH)" stroke="#6d757c"/>
+  <line x1="42" y1="300.5" x2="393" y2="300.5" stroke="#7d868d" stroke-dasharray="2 4"/>
+  <rect x="40" y="361" width="355" height="17" fill="url(#steelH)" stroke="#6d757c"/>
+  <line x1="42" y1="369.5" x2="393" y2="369.5" stroke="#7d868d" stroke-dasharray="2 4"/>
+  <!-- left joining block -->
+  <rect x="26" y="286" width="22" height="98" rx="3" fill="url(#wood)" stroke="#8a6a3d"/>
+
+  <!-- X motor with omega belt loop -->
+  <path d="M46,352 L112,352 Q120,352 127,346 L146,334 Q155,327 164,334 L183,346 Q190,352 198,352 L392,352" stroke="#222" stroke-width="3" fill="none"/>
+  <rect x="134" y="312" width="42" height="42" rx="4" fill="#2b2b2b" stroke="#000"/>
+  <circle cx="155" cy="333" r="11" fill="#444"/>
+  <circle cx="155" cy="333" r="7" fill="#c9ced2" stroke="#555"/>
+  <circle cx="113" cy="345" r="7" fill="#c9ced2" stroke="#555"/>
+  <circle cx="197" cy="345" r="7" fill="#c9ced2" stroke="#555"/>
+
+  <!-- Pen holder plate at end of arm -->
+  <rect x="388" y="282" width="62" height="106" rx="4" fill="#cfd6dc" stroke="#6d757c" filter="url(#shadow)"/>
+  <!-- servo -->
+  <rect x="394" y="292" width="24" height="13" rx="2" fill="#2f6fd6" stroke="#1b4c9c"/>
+  <line x1="410" y1="304" x2="420" y2="326" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <!-- pen in tube -->
+  <circle cx="426" cy="336" r="9" fill="#eee" stroke="#666" stroke-width="1.5"/>
+  <circle cx="426" cy="336" r="5.5" fill="#1f3a93"/>
+
+  <!-- Electronics on back block -->
+  <rect x="252" y="44" width="92" height="60" rx="3" fill="#0f6aa8" stroke="#0a4a76"/>
+  <rect x="257" y="38" width="84" height="54" rx="3" fill="#c8323b" stroke="#8e1f26"/>
+  <rect x="266" y="48" width="18" height="22" fill="#a3262e" stroke="#5e1218"/>
+  <rect x="270" y="52" width="10" height="10" fill="#d6dade"/>
+  <rect x="292" y="48" width="18" height="22" fill="#a3262e" stroke="#5e1218"/>
+  <rect x="296" y="52" width="10" height="10" fill="#d6dade"/>
+  <rect x="320" y="76" width="14" height="10" fill="#2a6ad1"/>
+  <!-- step-down -->
+  <rect x="356" y="52" width="30" height="18" rx="2" fill="#2e8b57" stroke="#1d5c39"/>
+  <!-- DC jack -->
+  <rect x="356" y="82" width="26" height="14" rx="2" fill="#1d1d1d"/>
+  <rect x="360" y="78" width="14" height="6" fill="#2fae5a"/>
+
+  <!-- Wires -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M382,89 C420,89 440,120 470,120" stroke="#222" stroke-width="3"/>
+    <path d="M257,60 C230,40 200,40 176,55" stroke="#555" stroke-width="2.5"/>
+    <path d="M280,92 C280,180 250,240 176,320" stroke="#555" stroke-width="2.5"/>
+    <path d="M341,62 C360,180 410,220 404,292" stroke="#e8892a" stroke-width="2"/>
+    <path d="M257,80 C210,140 40,120 20,90" stroke="#3d3d3d" stroke-width="3"/>
+  </g>
+
+  <!-- ===== Labels ===== -->
+  <g font-size="12" fill="#222">
+    <g stroke="#888" stroke-width="1">
+      <line x1="134" y1="55" x2="60" y2="34"/>
+      <line x1="111" y1="200" x2="58" y2="200"/>
+      <line x1="80" y1="560" x2="36" y2="600"/>
+      <line x1="155" y1="569" x2="190" y2="606"/>
+      <line x1="76" y1="390" x2="40" y2="436"/>
+      <line x1="155" y1="354" x2="200" y2="420"/>
+      <line x1="300" y1="309" x2="300" y2="438"/>
+      <line x1="450" y1="300" x2="508" y2="152"/>
+      <line x1="426" y1="345" x2="430" y2="520"/>
+      <line x1="345" y1="44" x2="380" y2="14"/>
+      <line x1="386" y1="58" x2="440" y2="40"/>
+      <line x1="470" y1="120" x2="520" y2="104"/>
+    </g>
+    <text x="4" y="30">Y motor (pancake NEMA 17)</text>
+    <text x="0" y="196">Y slides</text>
+    <text x="0" y="210">450 mm</text>
+    <text x="0" y="614">End block + rubber strip</text>
+    <text x="160" y="620">Idler</text>
+    <text x="0" y="450">Carriage</text>
+    <text x="0" y="464">(moves front–back)</text>
+    <text x="172" y="434">X motor + omega belt loop</text>
+    <text x="236" y="452">X slides 342 mm (arm moves left–right)</text>
+    <text x="470" y="146">Pen holder + SG90 servo</text>
+    <text x="400" y="536">Gel pen (falls by its own weight)</text>
+    <text x="350" y="12">Uno + CNC Shield + A4988 drivers</text>
+    <text x="444" y="44">5 V step-down</text>
+    <text x="524" y="102">12 V supply</text>
+    <text x="0" y="124">USB to computer</text>
+    <text x="250" y="612" fill="#777" font-style="italic">Top view, roughly to scale</text>
+    <text x="470" y="486" fill="#777">A4 paper, taped</text>
+  </g>
+  </g>
+
+  <!-- ============ SIDE VIEW (pen lift) ============ -->
+  <g transform="translate(640,80)">
+    <rect x="0" y="0" width="300" height="300" rx="10" fill="#ffffff" stroke="#d6d0c6"/>
+    <text x="16" y="26" font-size="15" font-weight="700" fill="#222">Side view: pen lift</text>
+
+    <!-- table and paper -->
+    <rect x="0" y="262" width="300" height="38" fill="#e8e1d6"/>
+    <rect x="30" y="256" width="240" height="6" fill="#fff" stroke="#ccc"/>
+
+    <!-- X slide arm -->
+    <rect x="16" y="128" width="110" height="14" fill="url(#steelH)" stroke="#6d757c"/>
+    <!-- holder plate -->
+    <rect x="110" y="122" width="130" height="12" fill="#cfd6dc" stroke="#6d757c"/>
+    <!-- tube -->
+    <rect x="160" y="100" width="22" height="64" fill="#e9ecef" stroke="#777"/>
+    <!-- pen -->
+    <rect x="165" y="60" width="12" height="188" rx="3" fill="#1f3a93"/>
+    <path d="M165,248 L177,248 L171,258 Z" fill="#111"/>
+    <!-- collar (zip tie) -->
+    <rect x="158" y="86" width="26" height="6" rx="2" fill="#222"/>
+    <!-- servo and arm -->
+    <rect x="200" y="96" width="30" height="26" rx="3" fill="#2f6fd6" stroke="#1b4c9c"/>
+    <circle cx="208" cy="100" r="4" fill="#fff" stroke="#999"/>
+    <path d="M208,100 L186,94" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M208,100 L186,94" stroke="#bbb" stroke-width="1" stroke-linecap="round"/>
+
+    <!-- lift arrows -->
+    <path d="M140,92 L140,72 M134,78 L140,72 L146,78" stroke="#c0392b" stroke-width="2" fill="none"/>
+    <path d="M140,222 L140,246 M134,240 L140,246 L146,240" stroke="#2e8b57" stroke-width="2" fill="none"/>
+
+    <g font-size="11" fill="#333">
+      <text x="16" y="50">Servo arm pushes collar up:</text>
+      <text x="16" y="64" fill="#c0392b">pen lifts 3–5 mm (M5)</text>
+      <text x="16" y="200">Arm swings clear:</text>
+      <text x="16" y="214" fill="#2e8b57">pen drops onto paper</text>
+      <text x="16" y="228" fill="#2e8b57">by its own weight (M3)</text>
+      <text x="200" y="146">SG90</text>
+      <text x="188" y="178">tube</text>
+      <text x="196" y="90">collar</text>
+    </g>
+  </g>
+
+  <!-- ============ Size note ============ -->
+  <g transform="translate(640,400)">
+    <rect x="0" y="0" width="300" height="200" rx="10" fill="#ffffff" stroke="#d6d0c6"/>
+    <text x="16" y="26" font-size="15" font-weight="700" fill="#222">At a glance</text>
+    <g font-size="12" fill="#333">
+      <text x="16" y="52">Footprint: about 25 × 55 cm beside the page</text>
+      <text x="16" y="74">Writing area: A4 (210 × 297 mm)</text>
+      <text x="16" y="96">Motion: drawer slides + GT2 belts</text>
+      <text x="16" y="118">Brain: Arduino Uno running grbl-servo</text>
+      <text x="16" y="140">Power: 12 V 3 A adapter; servo on 5 V</text>
+      <text x="16" y="162">Stays on USB to the computer while writing</text>
+      <text x="16" y="184">No floor: works on sheets, notebooks, cards</text>
+    </g>
+  </g>
+</svg>
